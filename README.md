@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi there, I'm Kaikai 👋
 
-<!--
-**elvory/elvory** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Artificial Intelligence Undergraduate  
+💻 Interested in Python, LLM Applications & AI Engineering  
+🌱 Currently learning software engineering, RAG and LLM development
 
-Here are some ideas to get you started:
+### 🚀 Featured Project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[AI Programming Tutor](https://github.com/elvory/ai-programming-tutor)**
+
+A work-in-progress programming learning assistant built with Python and Streamlit.
+
+- Progressive learning hints
+- Basic code diagnostics
+- Working toward LLM-powered feedback
+
+### 📚 Learning Journey
+
+**[AI-Study-2026](https://github.com/elvory/AI-Study-2026)**
+
+My learning journey covering Python, data structures, algorithms and practical AI development.
+
+### 🎯 Current Focus
+
+- Strengthening Python and software engineering fundamentals
+- Building practical LLM applications
+- Exploring RAG and AI Agent systems
+- Preparing for AI development internships
+
+---
+
+*Learning by building. Improving one project at a time.*
