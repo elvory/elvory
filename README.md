@@ -18,8 +18,6 @@
 
 [查看实验报告与逐题结果](https://github.com/elvory/rag-with-evaluation/blob/main/outputs/FINAL_PROJECT_REPORT.md#留出集逐题摘要) · [复现检索基线](https://github.com/elvory/rag-with-evaluation#跑检索基线)
 
-![AI Programming Tutor 工作台：左侧是题目，中间是 Monaco 编辑器，右侧展示真实 DeepSeek 请求返回的三级提示](https://raw.githubusercontent.com/elvory/ai-programming-tutor/2985e69e420611d4812b3b0391057fb01fdab034/outputs/day2-live-ai.png)
-
 ## 学习记录
 
 [AI-Study-2026](https://github.com/elvory/AI-Study-2026) · Python、数据结构与算法、PyTorch、Attention 和 RAG 的代码练习。
